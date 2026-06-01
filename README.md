@@ -1,5 +1,3 @@
-# MNIST Handwritten Digit Classification using TensorFlow
-
 ## Project Overview
 
 The goal of this project is to build and improve a Deep Neural Network for handwritten digit classification using the MNIST dataset.
@@ -90,5 +88,7 @@ The Dropout regularization technique improved the model performance and reduced 
 ## Author
 
 Name: Alexandros Gkourdoglou
+
 Ονοματεπώνυμο : Αλέξανδρος Γκούρδογλου
+
 Student ID (AEM): 5013
